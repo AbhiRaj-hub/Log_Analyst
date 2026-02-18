@@ -19,13 +19,14 @@ Actionable Insights: Provides recommended security steps based on the analysis r
 🛠️ Installation
 Ensure you have Python 3.x installed. No external dependencies are required.
 
-git clone https://github.com/your-repo/log-analysis-tool.git
+git clone https://github.com/AbhiRaj-hub/log-analysis-tool.git
 cd log-analysis-tool
+
+
 📖 Usage
 Run the tool by passing the log file path and an optional threshold for failed attempts.
 
 python main.py <log_file> [threshold]
-
 Example
 python log_analyzer.py access.log 10
 
@@ -33,13 +34,14 @@ python log_analyzer.py access.log 10
 📊 Sample Output
 The tool generates a detailed ASCII-enhanced report directly in your terminal:
 
+"""  
   _      ____   _____         _      _   _     _     _  __     _______   _____  ____ 
  | |    / __ \ / ____|       / \    | \ | |   / \   | | \ \   / /  ___| _   _|/ ___|
  | |   | |  | | |  __       / _ \   |  \| |  / _ \  | |  \ \_/ /| (___   | | | (___  
  | |   | |  | | | |_ |     / ___ \  | . ` | / ___ \ | |   \   /  \___ \  | |  \___ \ 
  | |___| |__| | |__| |    / /   \ \ | |\  |/ /   \ \  |____| |    ___) |_| |_ ____) |
  |______\____/ \_____|   /_/     \_\|_| \_/_/     \_\______|_|  |_____/ _____|_____/ 
- 
+"""
      >_ SYSTEM_SCAN: [COMPLETE]                                     VER: 1.0.1
 Report Section
 
