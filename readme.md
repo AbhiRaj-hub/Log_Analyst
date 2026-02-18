@@ -19,7 +19,7 @@ Actionable Insights: Provides recommended security steps based on the analysis r
 🛠️ Installation
 Ensure you have Python 3.x installed. No external dependencies are required.
 
-git clone https://github.com/AbhiRaj-hub/log-analysis-tool.git
+git clone https://github.com/AbhiRaj-hub/Log_Analyst.git
 cd log-analysis-tool
 
 
