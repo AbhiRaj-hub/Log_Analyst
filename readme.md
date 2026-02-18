@@ -32,19 +32,6 @@ python log_analyzer.py access.log 10
 
 
 📊 Sample Output
-The tool generates a detailed ASCII-enhanced report directly in your terminal:
-
-"""  
-  _      ____   _____         _      _   _     _     _  __     _______   _____  ____ 
- | |    / __ \ / ____|       / \    | \ | |   / \   | | \ \   / /  ___| _   _|/ ___|
- | |   | |  | | |  __       / _ \   |  \| |  / _ \  | |  \ \_/ /| (___   | | | (___  
- | |   | |  | | | |_ |     / ___ \  | . ` | / ___ \ | |   \   /  \___ \  | |  \___ \ 
- | |___| |__| | |__| |    / /   \ \ | |\  |/ /   \ \  |____| |    ___) |_| |_ ____) |
- |______\____/ \_____|   /_/     \_\|_| \_/_/     \_\______|_|  |_____/ _____|_____/ 
-"""
-     >_ SYSTEM_SCAN: [COMPLETE]                                     VER: 1.0.1
-Report Section
-
 Total Lines Processed: Total lines found in the file.
 
 Parsed Lines: Successfully matched log entries.
